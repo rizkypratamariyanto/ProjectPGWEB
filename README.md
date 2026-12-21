@@ -1,5 +1,8 @@
 # SOLO TOURISM MAP
-WebGIS tematik persebaran objek wisata di Kota Surakarta (Solo).
+# Deskripsi 
+Solo Tourism Map merupakan WebGIS tematik pariwisata yang dikembangkan untuk menyajikan informasi persebaran objek wisata di Kota Surakarta, Jawa Tengah. Aplikasi ini menampilkan lokasi berbagai destinasi wisata dalam bentuk peta interaktif yang dilengkapi dengan informasi nama objek wisata, kategori, alamat, kecamatan, dan deskripsi lokasi.
+
+WebGIS ini dikembangkan dengan mengintegrasikan HTML, CSS, JavaScript, LeafletJS, PHP, MySQL, dan GeoServer. LeafletJS digunakan untuk menampilkan peta interaktif dengan basemap OpenStreetMap, sedangkan GeoServer digunakan untuk menyajikan data spasial melalui layanan Web Map Service (WMS), termasuk layer batas administrasi. PHP digunakan untuk menghubungkan aplikasi dengan basis data MySQL agar informasi objek wisata dapat ditampilkan secara dinamis.
 
 ## Fitur
 - Landing page.
