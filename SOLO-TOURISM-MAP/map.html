@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peta Wisata | Solo Tourism Map</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-dark site-nav map-nav">
+    <div class="container-fluid map-nav-inner"><a class="navbar-brand fw-bold"
+        href="index.html">SOLO<span>TOURISM</span></a>
+      <div class="navbar-nav flex-row align-items-center"><a class="nav-link" href="index.html">Beranda</a><a
+          class="nav-link active" href="map.html">Peta Wisata</a><a class="nav-link" href="data-wisata.php">Data
+          Wisata</a></div>
+    </div>
+  </nav>
+  <main class="container-fluid px-lg-3 py-3 map-page">
+    <div class="page-title">
+      <div><span class="eyebrow"></span>
+        <h1>Peta Persebaran Wisata</h1>
+        <p>Objek wisata di Kota Surakarta, Jawa Tengah.</p>
+      </div>
+      <div class="d-flex align-items-center gap-2 flex-wrap">
+        <button type="button" id="toggleSidebar" class="btn btn-sm btn-sidebar-toggle" aria-expanded="true"
+          aria-controls="mapSidebar">« Sembunyikan Panel</button>
+      </div>
+    </div>
+    <div class="map-layout" id="mapLayout">
+      <aside class="map-sidebar" id="mapSidebar">
+        <label class="form-label fw-semibold" for="searchInput">Cari destinasi</label><input id="searchInput"
+          class="form-control form-control-sm mb-2" placeholder="Ketik nama objek wisata...">
+        <label class="form-label fw-semibold" for="categoryFilter">Filter kategori</label><select id="categoryFilter"
+          class="form-select form-select-sm mb-2">
+          <option value="">Semua kategori</option>
+        </select>
+        <div class="d-flex justify-content-between align-items-center mb-2 sidebar-list-head"><strong>Daftar
+            destinasi</strong><span class="small text-muted" id="resultCount">Memuat...</span></div>
+        <div id="placeList" class="place-list">
+          <div class="text-muted small">Mengambil data...</div>
+        </div>
+      </aside>
+      <section class="map-wrap">
+        <div id="map" aria-label="Peta interaktif objek wisata Kota Surakarta"></div>
+        <div class="map-legend">
+          <strong class="legend-title">Jenis wisata</strong>
+          <div id="legendList" class="legend-list">
+            <div class="small text-muted">Memuat kategori...</div>
+          </div>
+          <hr class="legend-divider">
+          <div class="legend-item"><i class="legend-line"></i><span>Batas Administrasi (WMS)</span></div>
+          <div id="wmsStatus" class="wms-status is-loading mt-2">GeoServer WMS: memuat...</div>
+          <div class="small text-muted mt-1">Basemap OpenStreetMap</div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container-fluid px-lg-4 d-flex justify-content-between flex-wrap gap-2"><span>Rizky Pratama
+        Riyanto</span></div>
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/map.js"></script>
+</body>
+
+</html>
