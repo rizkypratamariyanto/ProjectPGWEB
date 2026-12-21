@@ -14,16 +14,6 @@ WebGIS ini dikembangkan dengan mengintegrasikan HTML, CSS, JavaScript, LeafletJS
 ## Teknologi
 HTML, CSS, Bootstrap 5, JavaScript, LeafletJS, PHP (PDO), MySQL, GeoServer WMS, OpenStreetMap.
 
-## Cara menjalankan melalui XAMPP
-1. Ekstrak folder `SOLO-TOURISM-MAP` ke `C:\xampp\htdocs\`.
-2. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
-3. Buka `http://localhost/phpmyadmin`.
-4. Pilih menu **Import**, pilih `database/solo_tourism.sql`, lalu klik **Import/Go**.
-   SQL akan membuat database `solo_tourism` beserta tabel dan data contoh.
-5. Periksa `config.php`. Konfigurasi bawaan XAMPP: host `localhost`, database `solo_tourism`, user `root`, password kosong.
-6. Buka `http://localhost/SOLO-TOURISM-MAP/index.html`.
-7. Buka menu **Peta Wisata** dan **Data Wisata**.
-
 ## Struktur utama
 - `index.html`: landing page.
 - `map.html`: halaman peta interaktif.
