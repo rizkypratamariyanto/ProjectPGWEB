@@ -25,19 +25,26 @@ HTML, CSS, Bootstrap 5, JavaScript, LeafletJS, PHP (PDO), MySQL, GeoServer WMS, 
 - `geoserver/konfigurasi-wms.txt`: panduan publikasi dan integrasi WMS.
 
 ## Sumber dan kualitas data
-Data nama destinasi dan koordinat di SQL merupakan data awal/indikatif untuk demonstrasi pengembangan aplikasi, bukan dataset resmi yang telah diverifikasi. Sebelum dijadikan produk akhir, verifikasi setiap koordinat, alamat, kecamatan, nama resmi, akses kunjungan, dan status destinasi melalui sumber resmi (Dinas Kebudayaan dan Pariwisata Kota Surakarta, pengelola objek, BIG/Ina-Geoportal, atau sumber geospasial yang berizin). Cantumkan tanggal akses dan atribusi sumber pada laporan/README final.
+Data nama destinasi dan koordinat di SQL merupakan data awal/indikatif untuk demonstrasi pengembangan aplikasi, bukan dataset resmi yang telah diverifikasi. Sebelum dijadikan produk akhir, verifikasi setiap koordinat, alamat, kecamatan, nama resmi, akses kunjungan, dan status destinasi melalui sumber resmi (Dinas Kebudayaan dan Pariwisata Kota Surakarta, pengelola objek, BIG/Ina-Geoportal, atau sumber geospasial yang berizin).
 
 Basemap menggunakan OpenStreetMap. Atribusi ditampilkan pada peta; patuhi ketentuan penggunaan tile OpenStreetMap.
 
-## Catatan GeoServer
-Integrasi WMS disediakan sebagai blok konfigurasi opsional. Aplikasi belum mengklaim memiliki layer GeoServer yang telah dipublish. Anda harus menambahkan data spasial, membuat workspace/store/layer di GeoServer, lalu mengisi URL dan nama layer yang sesuai di `assets/js/map.js`.
+## Pengolahan Data
+Pengolahan data pada proyek Solo Tourism Map dilakukan melalui beberapa tahapan untuk menghasilkan informasi persebaran objek wisata di Kota Surakarta. Data yang digunakan terdiri atas data spasial berupa titik lokasi objek wisata dan layer batas administrasi wilayah.
+Pengumpulan Data, Pengolahan Data Atribut,Pengolahan Data Spasial, Penyimpanan Data pada MySQL,Publikasi Data Menggunakan GeoServer dan Visualisasi dan Integrasi WebGIS
 
-## Pemecahan masalah
-- **Data tidak muncul:** pastikan Apache dan MySQL aktif, database `solo_tourism` sudah diimpor, dan `config.php` sesuai.
-- **404 pada API:** pastikan folder berada tepat di `C:\xampp\htdocs\SOLO-TOURISM-MAP`.
-- **Peta kosong:** pastikan koneksi internet aktif karena Leaflet dan tile OSM memakai CDN/internet.
-- **Koneksi database gagal:** cek ekstensi PDO MySQL pada PHP dan kredensial di `config.php`.
-- **WMS tidak muncul:** cek URL GetCapabilities, nama workspace/layer, CRS, dan konsol browser.
+## Tampilan Website 
+Loading Page
+<img width="1347" height="856" alt="image" src="https://github.com/user-attachments/assets/ce6456c7-21a4-4094-8047-4670fad2c85d" />
 
-## Pengembangan berikutnya
-Tambahkan fitur CRUD admin dengan autentikasi, foto objek wisata, tautan navigasi, batas administrasi WMS, dan validasi koordinat.
+Peta 
+<img width="1882" height="887" alt="image" src="https://github.com/user-attachments/assets/170153da-443f-40a6-999b-bb3ece0bee27" />
+
+Table
+<img width="1251" height="862" alt="image" src="https://github.com/user-attachments/assets/caa3ffff-91cf-4607-b324-e12b0ed68ef3" />
+
+
+## Pengembangan 
+Rizky Pratama Riyanto 25/568899/SV/27557
+
+Program Studi Sistem Informasi Geografis Departemen Teknologi Kebumian Sekolah Vokasi Universitas Gadjah Mada 2026
